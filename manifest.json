@@ -1,0 +1,10 @@
+{
+  "name": "Custom Account Switcher",
+  "description": "بلوقين مخصص مدمج للتبديل بين الحسابات عبر التوكن بسهولة",
+  "author": "Developer",
+  "main": "index.js",
+  "hash": "1.0.0",
+  "vendetta": {
+    "icon": "ic_account_circle_24dp"
+  }
+}
